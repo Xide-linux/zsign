@@ -31,7 +31,7 @@ int zsign(
 	NSString *displayname,
 	NSString *bundleversion,
 	bool adhoc,
-	bool dontGenerateEmbeddedMobileProvision,
+	bool removeProvision,
 	void(^completionHandler)(BOOL success)
 );
 

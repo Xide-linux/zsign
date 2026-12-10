@@ -55,8 +55,7 @@ let package = Package(
 			publicHeadersPath: "src/include",
 			cxxSettings: [
 				.headerSearchPath("src"),
-				.headerSearchPath("src/common"),
-				.unsafeFlags(["-std=c++17"])
+				.headerSearchPath("src/common")
 			],
 			linkerSettings: [
 				.linkedFramework("OpenSSL"),
@@ -72,5 +71,6 @@ let package = Package(
 				"zsign.swift"
 			]
 		)
-	]
+	],
+	cxxLanguageStandard: .cxx17
 )
